@@ -1,0 +1,13 @@
+year,region,service,competitor,revenueUSD,yoyGrowthPct,source
+2024,NA,Cloud,Accenture,12500,8.5,Accenture AR 2024
+2024,NA,Analytics,Accenture,5200,6.2,Accenture AR 2024
+2024,NA,AI,Accenture,3250,13.5,Accenture AR 2024; Gartner 2024
+2024,NA,Infra,Accenture,7100,2.8,Accenture AR 2024
+2024,EMEA,Cloud,Accenture,9800,7.5,Accenture AR 2024
+2024,EMEA,Analytics,Accenture,4100,5.9,Accenture AR 2024
+2024,EMEA,AI,Accenture,2600,12.8,Accenture AR 2024; IDC 2024
+2024,EMEA,Infra,Accenture,5900,2.2,Accenture AR 2024
+2024,APAC,Cloud,Accenture,8100,9.1,Accenture AR 2024
+2024,APAC,Analytics,Accenture,3450,7.8,Accenture AR 2024
+2024,APAC,AI,Accenture,2100,14.2,Accenture AR 2024; Statista 2024
+2024,APAC,Infra,Accenture,4800,3.1,Accenture AR 2024
